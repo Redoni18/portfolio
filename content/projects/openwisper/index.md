@@ -7,8 +7,8 @@ stack: [Swift, whisper.cpp, Metal, AVAudioEngine]
 links:
   live: https://redoni18.github.io/openwisper/
   repo: https://github.com/Redoni18/openwisper
-featured: true
-order: 4
+featured: false
+order: 5
 preview:
   src: /projects/openwisper/preview.webp
   srcDark: /projects/openwisper/preview-dark.webp
